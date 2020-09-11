@@ -1,1 +1,1 @@
-[Panel](https://github.com/MNSyarief/TEST/wiki/Creating-a-Panel)
+## [1. Creating Panel](https://github.com/MNSyarief/TEST/wiki/Creating-a-Panel)
